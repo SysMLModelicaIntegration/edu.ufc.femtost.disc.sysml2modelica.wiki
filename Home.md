@@ -5,3 +5,4 @@ This project is an implementation of the [OMG SysML-Modelica Transformation](htt
 You wil find on this wiki: 
 * A description of each eclipse plugin project [here](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/wiki/Eclipse-plugins-description).
 * Detailled instructions to install the plugin [here](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/wiki/Detailled-instructions).
+* How to perform transformation here.
