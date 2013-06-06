@@ -1,4 +1,4 @@
-The following are the requirements to use the Topcased plugin:
+The following are the requirements to use the sysml2modelica plugin in Topcased:
 
 The plugin was not tested on a Topcased Standalone. I recommend to use this guideline to use/contribute the plugin
 
