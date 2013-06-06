@@ -15,4 +15,6 @@ _N.B: The metamodel folder contains the OpenModelicaAbstractSyntax metamodel for
 
 The project **edu.ufc.femtost.disc.sysml4modelica.problemmetamodel** contains the ecore Problem metamodel. The _metamodel_ folder contains the ecore, the ecorediag (graphic view of the ecore) and the genmodel (to generate classes). This project permits to register the Problem metamodel in the EMF Registry in order to perform transformation. This metamodel is usefull to perform a SysML consistency verification according to the constraints defined in the SysML-Modelica specification.
 
-The project **edu.ufc.femtost.disc.sysml4modelica.profile**
+The project **edu.ufc.femtost.disc.sysml4modelica.profile** contains an implementation of the profile defined in the SysML-Modelica specification. The _profile_ folder contains the uml file, umldi (graphic view), ecore and genmodel to register Packages in the EMF-Registry. This project also contains a first implementation of the Modelica Standard library usiçng the profile. This library can be imported into a SysML model to benefit of modelica objects already available. 
+
+_N.B: The profile is not totally compliant with the specification: see [issue 1](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/1) and [issue 2](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/2)_
