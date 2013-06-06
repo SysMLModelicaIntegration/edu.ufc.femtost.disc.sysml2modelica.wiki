@@ -21,4 +21,6 @@ _N.B 1: The profile is not totally compliant with the specification: see [issue 
 
 _N.B 2: The library is not complete: only few modelica objects are modelised in sysml...it is a very very long work :)_
 
-The project **edu.ufc.femtost.disc.sysml4modelica.sysml2modelica** is an ATL plugin project. It permits to transform a SysML model (conforms to the _http://www.topcased.org/2.0/sysML_ metamodel) into a Modelica model (conforms to the _http://www.femto-st.fr/disc/Modelica.ecore_ metamodel, available in the edu.ufc.femtost.disc.sysml4modelica.modelicametamodel project). 
+The project **edu.ufc.femtost.disc.sysml4modelica.sysml2modelica** is an ATL plugin project. It permits to transform a SysML model (conforms to the SysML metamodel of Topcased) into a Modelica model (conforms to the Modelica metamodel, available in the edu.ufc.femtost.disc.sysml4modelica.modelicametamodel project). This project contains the ATL file and Java classes to perform the transformation. 
+
+The project **edu.ufc.femtost.disc.sysml4modelica.sysml2problem** is an ATL plugin project. It permits to transform a SysML model (conforms to the SysML metamodel of Topcased) into a Problem model (conforms to the Problem metamodel, available in the edu.ufc.femtost.disc.sysml4modelica.problemmetamodel project). This project contains the ATL file and Java classes to perform the transformation and to generate problems according to the constraints defined in the SysML-Modelica specification. 
