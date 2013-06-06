@@ -7,7 +7,7 @@ The plugin edu.ufc.femtost.disc.sysml2modelica is composed of 7 Eclipse plugin p
 * edu.ufc.femtost.disc.sysml4modelica.sysml2problem 	
 * edu.ufc.femtost.disc.sysml4modelica.ui 
 
-The project **edu.ufc.femtost.disc.sysml4modelica.codegen** is the Acceleo plugin project to generate Modelica code from a Modelica model (Model-to-Text). It contains 4 .mtl files to generate Modelica code and classes to perform the generation. 
+The project **edu.ufc.femtost.disc.sysml4modelica.codegen** is the Acceleo plugin project to generate Modelica code from an instance of the Modelica metamodel (Model-to-Text). It contains 4 .mtl files to generate Modelica code and classes to perform the generation. 
 
 The project **edu.ufc.femtost.disc.sysml4modelica.modelicametamodel** contains the ecore Modelica metamodel. The _metamodel_ folder contains the ecore, the ecorediag (graphic view of the ecore) and the genmodel (to generate classes). This project permits to register the Modelica metamodel in the EMF Registry in order to perform transformation. 
 
@@ -19,4 +19,6 @@ The project **edu.ufc.femtost.disc.sysml4modelica.profile** contains an implemen
 
 _N.B 1: The profile is not totally compliant with the specification: see [issue 1](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/1) and [issue 2](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/2)_
 
-_N.B 2: The library is not complete: only few modelica objects are modelised in sysml...it is a very very long works :)_
+_N.B 2: The library is not complete: only few modelica objects are modelised in sysml...it is a very very long work :)_
+
+The project **edu.ufc.femtost.disc.sysml4modelica.sysml2modelica** is an ATL plugin project. It permits to transform a SysML model (conforms to the _http://www.topcased.org/2.0/sysML_ metamodel) into a Modelica model (conforms to the _http://www.femto-st.fr/disc/Modelica.ecore_ metamodel, available in the edu.ufc.femtost.disc.sysml4modelica.modelicametamodel project). 
