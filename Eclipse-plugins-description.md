@@ -17,4 +17,6 @@ The project **edu.ufc.femtost.disc.sysml4modelica.problemmetamodel** contains th
 
 The project **edu.ufc.femtost.disc.sysml4modelica.profile** contains an implementation of the profile defined in the SysML-Modelica specification. The _profile_ folder contains the uml file, umldi (graphic view), ecore and genmodel to register Packages in the EMF-Registry. This project also contains a first implementation of the Modelica Standard library usiçng the profile. This library can be imported into a SysML model to benefit of modelica objects already available. 
 
-_N.B: The profile is not totally compliant with the specification: see [issue 1](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/1) and [issue 2](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/2)_
+_N.B 1: The profile is not totally compliant with the specification: see [issue 1](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/1) and [issue 2](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/issues/2)_
+
+_N.B 2: The library is not complete: only few modelica objects are modelised in sysml...it is a very very long works :)_
