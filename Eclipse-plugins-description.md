@@ -1,8 +1,18 @@
 The plugin edu.ufc.femtost.disc.sysml2modelica is composed of 7 Eclipse plugin projects : 
-* edu.ufc.femtost.disc.sysml4modelica.codegen 	
+* edu.ufc.femtost.disc.sysml4modelica.codegen
 * edu.ufc.femtost.disc.sysml4modelica.modelicametamodel 	
-* edu.ufc.femtost.disc.sysml4modelica.problemmetamodel 	
+* edu.ufc.femtost.disc.sysml4modelica.problemmetamodel
 * edu.ufc.femtost.disc.sysml4modelica.profile 	
 * edu.ufc.femtost.disc.sysml4modelica.sysml2modelica 	
 * edu.ufc.femtost.disc.sysml4modelica.sysml2problem 	
-* edu.ufc.femtost.disc.sysml4modelica.ui 		
+* edu.ufc.femtost.disc.sysml4modelica.ui 
+
+The project **edu.ufc.femtost.disc.sysml4modelica.codegen** is the Acceleo plugin project to generate Modelica code from a Modelica model (Model-to-Text). It contains 4 .mtl files to generate Modelica code and classes to perform the generation. 
+
+The project **edu.ufc.femtost.disc.sysml4modelica.modelicametamodel** contains the ecore Modelica metamodel. The _metamodel_ folder contains the ecore, the ecorediag (graphic view of the ecore) and the genmodel (to generate classes). This project permits to register the Modelica metamodel in the EMF Registry in order to perform transformation. 
+
+_N.B: The metamodel folder contains the OpenModelicaAbstractSyntax metamodel for future enhancements: it is not used yet._
+
+The project **edu.ufc.femtost.disc.sysml4modelica.problemmetamodel** contains the ecore Problem metamodel. The _metamodel_ folder contains the ecore, the ecorediag (graphic view of the ecore) and the genmodel (to generate classes). This project permits to register the Problem metamodel in the EMF Registry in order to perform transformation. This metamodel is usefull to perform a SysML consistency verification according to the constraints defined in the SysML-Modelica specification.
+
+The project **edu.ufc.femtost.disc.sysml4modelica.profile**
