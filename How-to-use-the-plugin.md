@@ -14,4 +14,5 @@ Now we can start to model the two tanks system:
 * Create two new blocks named _Interfaces_ and _Components_ and stereotype them with _ModelicaPackage_.
 * Now we can make a first check by doing a right-click on the .sysml file _SysML4Modelica -> Check SysML Model_ (see [screenshot](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/blob/master/imagesWiki/popupMenu.jpg)).If everything is ok you must see an _info_ item in the Problems view of Topcased: this means that the sysml2problem "checker" did not find any errors.
 
+To be continued...
 
