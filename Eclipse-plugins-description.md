@@ -1,4 +1,4 @@
-The plugin edu.ufc.femtost.disc.sysml2modelica is composed of 7 Eclipse plugin projects. In the folder _common_ of the git repository, you will find plugins that are common to Topcased and Papyrus. Indeed, if you use Topcased or Papyrus, you will have to import theses plugins in your workspace. 
+The plugin edu.ufc.femtost.disc.sysml2modelica is composed of 7 Eclipse plugin projects. In the folder _common_ of the git repository, you will find plugins that are common to Topcased and Papyrus. Indeed, if you use Topcased or Papyrus, you will have to import these plugins in your workspace. 
  
 * edu.ufc.femtost.disc.sysml4modelica.codegen (common folder)
 * edu.ufc.femtost.disc.sysml4modelica.modelicametamodel (common folder)	
