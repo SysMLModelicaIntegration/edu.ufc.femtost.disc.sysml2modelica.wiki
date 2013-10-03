@@ -1,11 +1,14 @@
-The plugin edu.ufc.femtost.disc.sysml2modelica is composed of 7 Eclipse plugin projects : 
-* edu.ufc.femtost.disc.sysml4modelica.codegen
-* edu.ufc.femtost.disc.sysml4modelica.modelicametamodel 	
-* edu.ufc.femtost.disc.sysml4modelica.problemmetamodel
-* edu.ufc.femtost.disc.sysml4modelica.profile 	
-* edu.ufc.femtost.disc.sysml4modelica.sysml2modelica 	
-* edu.ufc.femtost.disc.sysml4modelica.sysml2problem 	
-* edu.ufc.femtost.disc.sysml4modelica.ui 
+The plugin edu.ufc.femtost.disc.sysml2modelica is composed of 7 Eclipse plugin projects. In the folder _common_ of the git repository, you will find plugins that are common to Topcased and Papyrus. Indeed, if you use Topcased or Papyrus, you will have to import theses plugins in your workspace. 
+ 
+* edu.ufc.femtost.disc.sysml4modelica.codegen (common folder)
+* edu.ufc.femtost.disc.sysml4modelica.modelicametamodel (common folder)	
+* edu.ufc.femtost.disc.sysml4modelica.problemmetamodel (common folder)
+* edu.ufc.femtost.disc.sysml4modelica.X.profile (X = topcased or papyrus ; plugin-X folder) 	
+* edu.ufc.femtost.disc.sysml4modelica.X.sysml2modelica (X = topcased or papyrus ; plugin-X folder) 	
+* edu.ufc.femtost.disc.sysml4modelica.X.sysml2problem (X = topcased or papyrus ; plugin-X folder) 	
+* edu.ufc.femtost.disc.sysml4modelica.X.ui (X = topcased or papyrus ; plugin-X folder)
+
+NB: If you just want to **use** the SysML-Modelica plugin, you only have to get the update site plugin in the folder _plugin-papyrus_ or _plugin-topcased_, depending which modeler you are using. 
 
 The project **edu.ufc.femtost.disc.sysml4modelica.codegen** is the Acceleo plugin project to generate Modelica code from an instance of the Modelica metamodel (Model-to-Text). It contains 4 .mtl files to generate Modelica code and classes to perform the generation. 
 
