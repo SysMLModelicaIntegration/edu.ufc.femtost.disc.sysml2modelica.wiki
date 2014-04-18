@@ -12,5 +12,5 @@ The plugin was not tested on a Topcased Standalone. I recommend to use this guid
 
 If everything is ok, you can now clone the git hub repository or just get the **edu.ufc.femtost.disc.sysml4modelica.updatesite** project. 
 
-To install the plugin via the update site: _Help -> Install New Software_ then click on _Add...->Local.._ and choose the **edu.ufc.femtost.disc.sysml4modelica.updatesite** project (which is in the "plugin-tocased" folder). Give a name then _OK_. You can now install the plugin.
+To install the plugin via the update site: _Help -> Install New Software_ then click on _Add...->Local.._ and choose the **edu.ufc.femtost.disc.sysml4modelica.updatesite** project (which is in the "plugin-topcased" folder). Give a name then _OK_. You can now install the plugin.
 
