@@ -10,7 +10,7 @@ The plugin was not tested on a Topcased Standalone. I recommend to use this guid
 **Warning**: Sometimes after bookmarks import, the Indigo update-site is removed. Topcased requires this update-site to perform installation. Please check that the Indigo update-site is still available after import step and add it again if needed: Indigo - http://download.eclipse.org/releases/indigo
 * Then select the TOPCASED 5.3 update-site and install it.
 
-If everything is ok, you can now clone the git hub repository or just get the **edu.ufc.femtost.disc.sysml4modelica.updatesite** project. 
+If everything is ok, you can now clone the git hub repository or just get the **edu.ufc.femtost.disc.sysml4modelica.topcased.updatesite** project. 
 
-To install the plugin via the update site: _Help -> Install New Software_ then click on _Add...->Local.._ and choose the **edu.ufc.femtost.disc.sysml4modelica.updatesite** project (which is in the "plugin-topcased" folder). Give a name then _OK_. You can now install the plugin.
+To install the plugin via the update site: _Help -> Install New Software_ then click on _Add...->Local.._ and choose the **edu.ufc.femtost.disc.sysml4modelica.topcased.updatesite** project (which is in the "plugin-topcased" folder). Give a name then _OK_. You can now install the plugin.
 
