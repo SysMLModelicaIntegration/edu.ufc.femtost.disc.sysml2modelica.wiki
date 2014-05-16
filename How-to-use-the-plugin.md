@@ -1,4 +1,4 @@
-This page makes a tutorial to explain how to generate Modelica code from a SysML model in Topcased. This tutorial takes, as an example, the TwoTanks system. 
+This page is a tutorial to explain how to generate Modelica code from a SysML model in Topcased. This tutorial takes, as an example, the TwoTanks system. 
 
 First of all you have to create a Topcased project : _File -> New -> Other_ then open Topcased and choose Topcased Project (see [screenshot](https://github.com/SysMLModelicaIntegration/edu.ufc.femtost.disc.sysml2modelica/blob/master/imagesWiki/newProject.jpg)).
 
